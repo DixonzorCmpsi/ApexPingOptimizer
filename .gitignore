@@ -1,0 +1,33 @@
+## .NET / Visual Studio
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.vsidx
+*.lock
+*.log
+
+## Build outputs
+publish/
+*.exe
+*.pdb
+*.dll
+
+## IDE
+.idea/
+*.swp
+*.swo
+.vscode/
+
+## OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+## Local config & secrets
+*.local.json
+*.secret.json

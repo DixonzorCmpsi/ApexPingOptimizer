@@ -1,0 +1,22 @@
+{
+  "_comment": "Apex Legends datacenter IPs (community-reported). EA does not publish an official list — these can decay. To add the IP YOU connect to: in Apex, open the Data Center screen on the title menu; the IP is shown next to each entry. Add it below and PR it back to the repo.",
+  "servers": [
+    { "region": "NA-West", "name": "Oregon (GCE 1)",        "ip": "104.198.102.93" },
+    { "region": "NA-West", "name": "Oregon (GCE 2)",        "ip": "104.198.101.253" },
+    { "region": "NA-West", "name": "Oregon (AWS 1)",        "ip": "52.40.240.176" },
+    { "region": "NA-West", "name": "Oregon (AWS 2)",        "ip": "52.42.44.79" },
+    { "region": "NA-West", "name": "Salt Lake City",        "ip": "107.182.233.168" },
+    { "region": "NA-Central", "name": "Dallas",             "ip": "63.251.239.123" },
+    { "region": "NA-Central", "name": "St. Louis",          "ip": "209.239.121.82" },
+    { "region": "NA-Central", "name": "Iowa (GCE 1)",       "ip": "130.211.193.234" },
+    { "region": "NA-Central", "name": "Iowa (GCE 2)",       "ip": "104.197.17.180" },
+    { "region": "NA-Central", "name": "Iowa (GCE 3)",       "ip": "104.197.136.10" },
+    { "region": "NA-Central", "name": "Iowa (GCE 4)",       "ip": "104.197.42.178" },
+    { "region": "NA-East",    "name": "New York",           "ip": "107.150.147.67" },
+    { "region": "NA-East",    "name": "Virginia (AWS 1)",   "ip": "52.6.64.33" },
+    { "region": "NA-East",    "name": "Virginia (AWS 2)",   "ip": "52.86.226.95" },
+    { "region": "NA-East",    "name": "S. Carolina (GCE 1)","ip": "104.196.43.45" },
+    { "region": "NA-East",    "name": "S. Carolina (GCE 2)","ip": "35.196.104.104" },
+    { "region": "NA-East",    "name": "S. Carolina (GCE 3)","ip": "104.196.8.33" }
+  ]
+}
